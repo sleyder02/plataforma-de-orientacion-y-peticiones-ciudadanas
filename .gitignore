@@ -1,22 +1,9 @@
-# Variables de entorno y secretos
 .env
 *.env
-
-# Dependencias
+credentials.json
+google-credentials.json
+service-account.json
+*.credentials.json
 node_modules/
-
-# Archivos subidos en pruebas
-uploads/*
-!uploads/.gitkeep
-
-# Logs locales
-logs/*
-!logs/.gitkeep
-
-# Archivos temporales
 tmp/*
 !tmp/.gitkeep
-
-# Sistema operativo
-.DS_Store
-Thumbs.db
