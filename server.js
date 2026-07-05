@@ -1,5 +1,6 @@
 require("dotenv").config();
 
+const dashboardRoutes = require("./src/routes/dashboard.routes");
 const peticionesRoutes = require("./src/routes/peticiones.routes");
 const authRoutes = require("./src/routes/auth.routes");
 const express = require("express");
@@ -18,6 +19,9 @@ app.use(express.static(path.join(__dirname, "public")));
 
 app.use("/api/peticiones", peticionesRoutes);
 app.use("/api/auth", authRoutes);
+app.use("/api/dashboard", dashboardRoutes);
+
+
 
 app.get("/", (req, res) => {
   res.send(`

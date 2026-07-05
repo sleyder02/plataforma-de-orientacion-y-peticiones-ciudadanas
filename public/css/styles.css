@@ -3,7 +3,7 @@ body {
   margin: 0;
   padding: 20px;
   line-height: 1.5;
-  background: #f7f7f7;
+  background: #28282B;
 }
 
 main {
@@ -64,4 +64,31 @@ pre {
   border: 1px solid #b6dcff;
   border-radius: 6px;
   margin-top: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+th,
+td {
+  padding: 8px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #f0f0f0;
+}
+
+.estado {
+  font-weight: bold;
+}
+
+.sin-documento {
+  color: #777;
+  font-style: italic;
 }
