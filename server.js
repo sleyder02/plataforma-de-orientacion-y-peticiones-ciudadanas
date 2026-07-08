@@ -34,6 +34,7 @@ app.get("/", (req, res) => {
     <ul>
       <li><a href="/estado">Ver estado</a></li>
       <li><a href="/peticion.html">Formulario de petición - Próxima clase</a></li>
+      <li><a href="/login.html">Fomulario - Inicio de sesión</a></li>
     </ul>
   `);
 });
