@@ -56,8 +56,8 @@ Respuesta personal a la pregunta debatida:
 
 ## Evidencia
 
-Commit realizado:
+Commit realizado:git commit -m "Clase 53 agrega cambio de estado y observaciones"
 
-Estado final de la tarjeta ClickUp:
+Estado final de la tarjeta ClickUp:completado
 
 Observaciones:

@@ -1,6 +1,8 @@
 const express = require("express");
 const { enviarPeticionAN8n } = require("../services/n8n.service");
 
+const { prepararDocumentoEditable } = require("../services/documento.service");
+
 const router = express.Router();
 
 function validarPeticion(datos) {
@@ -38,6 +40,15 @@ router.post("/generar", async (req, res) => {
         mensaje: error
       });
     }
+    const documentoEditable = await prepararDocumentoEditable(datos);
+    return res.json({
+  ok: true,
+  mensaje: "Solicitud recibida correctamente.",
+  modo: resultadoN8n.modo || "n8n",
+  estado: resultadoN8n.estado || "recibida",
+  linkDocumento: resultadoN8n.linkDocumento || documentoEditable.linkGoogleDoc || null,
+  documentoEditable
+});
 
     const resultadoN8n = await enviarPeticionAN8n({
       ...datos,
