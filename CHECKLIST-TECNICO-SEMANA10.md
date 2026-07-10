@@ -2,44 +2,44 @@
 
 ## Proyecto base
 
-- [ ] Existe estructura de carpetas.
-- [ ] Existe servidor Node.js.
-- [ ] Existe ruta `/estado`.
-- [ ] Existe `.gitignore`.
-- [ ] Existe `.env.example`.
-- [ ] No se sube `.env`.
+- [SI ] Existe estructura de carpetas.
+- [SI ] Existe servidor Node.js.
+- [SI ] Existe ruta `/estado`.
+- [SI ] Existe `.gitignore`.
+- [SI ] Existe `.env.example`.
+- [NO ] No se sube `.env`.
 
 ## Formulario
 
-- [ ] Existe `public/peticion.html`.
-- [ ] Existe `public/js/peticion.js`.
-- [ ] Existe `public/css/styles.css`.
-- [ ] El formulario carga en navegador.
-- [ ] El formulario muestra advertencia.
-- [ ] El formulario genera vista previa.
-- [ ] El formulario permite copiar borrador.
-- [ ] El formulario envía datos al backend.
+- [SI ] Existe `public/peticion.html`.
+- [ SI] Existe `public/js/peticion.js`.
+- [SI ] Existe `public/css/styles.css`.
+- [ SI] El formulario carga en navegador.
+- [SI ] El formulario muestra advertencia.
+- [SI ] El formulario genera vista previa.
+- [SI ] El formulario permite copiar borrador.
+- [SI ] El formulario envía datos al backend.
 
 ## Backend
 
-- [ ] Existe `src/routes/peticiones.routes.js`.
-- [ ] Existe `src/services/n8n.service.js`.
-- [ ] La ruta `POST /api/peticiones/generar` responde.
-- [ ] El modo mock funciona.
-- [ ] El webhook n8n está configurado o documentado.
+- [SI ] Existe `src/routes/peticiones.routes.js`.
+- [SI ] Existe `src/services/n8n.service.js`.
+- [SI ] La ruta `POST /api/peticiones/generar` responde.
+- [SI ] El modo mock funciona.
+- [ SI] El webhook n8n está configurado o documentado.
 
 ## Integraciones
 
-- [ ] n8n está configurado o documentado.
-- [ ] DeepSeek está configurado o documentado.
-- [ ] Google Docs está configurado o documentado.
-- [ ] Google Sheets está configurado o documentado.
-- [ ] Telegram está configurado o documentado.
+- [SI ] n8n está configurado o documentado.
+- [SI ] DeepSeek está configurado o documentado.
+- [SI ] Google Docs está configurado o documentado.
+- [SI ] Google Sheets está configurado o documentado.
+- [SI ] Telegram está configurado o documentado.
 
 ## Git
 
-- [ ] Hay rama por clase.
-- [ ] Hay commits claros.
-- [ ] No se subieron tokens.
-- [ ] No se subieron API keys.
-- [ ] No se usaron datos reales.
+- [SI ] Hay rama por clase.
+- [SI ] Hay commits claros.
+- [NO ] No se subieron tokens.
+- [NO ] No se subieron API keys.
+- [NO ] No se usaron datos reales.

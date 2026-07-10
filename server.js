@@ -5,6 +5,7 @@ const peticionesRoutes = require("./src/routes/peticiones.routes");
 const authRoutes = require("./src/routes/auth.routes");
 const express = require("express");
 const path = require("path");
+const documentosRoutes = require("./src/routes/documentos.routes");
 
 const app = express();
 
@@ -20,6 +21,8 @@ app.use(express.static(path.join(__dirname, "public")));
 app.use("/api/peticiones", peticionesRoutes);
 app.use("/api/auth", authRoutes);
 app.use("/api/dashboard", dashboardRoutes);
+
+
 
 
 
@@ -51,7 +54,7 @@ app.get("/estado", (req, res) => {
   });
 });
 
-
+app.use("/api/documentos", documentosRoutes);
 
 
 app.use((req, res) => {
